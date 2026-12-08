@@ -1,3 +1,21 @@
 #include <stdio.h>
 void main()
 {
+  int fib[20],n,i;
+printf("enter the number of fibonocci series to be operated\n");
+scanf("%d",&n);
+fib[0]=0;
+fib[1]=1;
+if(n==1)
+  printf("fibanocci series is %d\t%d",fib[0],fib[1]);
+else
+  for(i=2;i<n;i++)
+{
+fib[i]=fib[i-1]+fib[i-2];
+}
+printf("the fibonacci series are i\n");
+for(i=0;i<n;i++)
+{
+printf("%d\t",fib[i]);
+}
+}
