@@ -2,7 +2,7 @@
 #include<string.h>
 void main()
 {
-  char str1[50];str2[50];
+  char str1[50],str2[50];
 int i,j,len,x;
 printf("enter string1\n");
 scanf("%s",str1);
@@ -14,5 +14,15 @@ str2[j]=str1[i];
 j++;
 }
 str2[j]='\0';
+printf("the original string = %s\n",str1);
+printf("the reversed string = %s\n",str2);
+x=strcmp(str1,str2);
+if (x==0)
+  printf("%s is a palindrome\n",str1);
+else
+  printf("%s is not a palindrome\n",str1);
+}
+
+  
   
 
