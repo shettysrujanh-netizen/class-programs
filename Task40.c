@@ -7,6 +7,8 @@ int len;
 printf("enter a string\n");
 scanf("%s",str1);
 len=strlen(str1);
+printf("length of the string=%d\n",len);
+}
 
 
 
