@@ -4,3 +4,7 @@ void main()
 {
   char str1[50];
 int len;
+printf("enter a string\n");
+scanf("%s",str1);
+
+
