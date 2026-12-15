@@ -6,5 +6,7 @@ void main()
 int len;
 printf("enter a string\n");
 scanf("%s",str1);
+len=strlen(str1);
+
 
 
