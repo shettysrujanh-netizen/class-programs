@@ -2,3 +2,5 @@
 #include<string.h>
 void main()
 {
+  char str1[50];
+int len;
