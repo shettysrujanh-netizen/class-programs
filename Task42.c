@@ -8,5 +8,9 @@ scanf("%d",&n);
 x=sum(n);
 printf("sum of natural numbers=%d\n",x);
 {
-
+int sum(int n)
+{
+  int res=0,i;
+for(i=1;i<n;i++)
+  res=res+i;
 
