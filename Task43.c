@@ -2,3 +2,10 @@
 #include<string.h>
 void main()
 {
+char str1[30],str2[30];
+printf("enter string\n");
+scanf("%s",str1);
+strcpy(str2,str1);
+printf("the copied string is=%s\n",str2);
+}
+    
