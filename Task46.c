@@ -25,3 +25,16 @@ for (j = 0; j < c; j++)
 scanf("%d", &b[i][j]);
 }
 }
+
+addMatrices(a, b, sum, r, c);
+
+printf("Sum of matrices:\n");
+for (i = 0; i < r; i++) 
+{
+for (j = 0; j < c; j++) {
+printf("%d ", sum[i][j]);
+}
+printf("\n");
+}
+return 0;
+}
