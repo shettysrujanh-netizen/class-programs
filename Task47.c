@@ -1,6 +1,7 @@
 #include<stdio.h>
 void main()
 {
+  int a[50],n,i,j,temp;
 printf("enter the number of elements");
 scanf("%d",&n);
 
