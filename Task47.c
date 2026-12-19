@@ -21,3 +21,10 @@ a[j+1]=temp;
 }
 }
 }
+printf("sorted elements");
+for(i=0;i<n;i++)
+{
+printf("%d\t",a[i]);
+}
+}
+
