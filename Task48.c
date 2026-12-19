@@ -21,3 +21,14 @@ if(key==a[mid])
 found=1;
 break;
 }
+else
+if(key>a[mid])
+low=mid+1;
+else
+high=mid-1;
+}
+if(found==1)
+printf("element found at position %d\n",mid+1);
+else
+printf("element not found\n");
+}
