@@ -18,3 +18,12 @@ printf("strings are different\n");
 exit(0);
 for(i=0;str1[i]!='\0';i++)
 {
+if(str1[i]!=str2[i])
+{
+printf("strings are different\n");
+exit(0);
+}
+}
+printf("strings are same\n");
+return 0;
+}
