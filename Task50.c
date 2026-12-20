@@ -3,3 +3,9 @@
 #include<string.h>
 int main()
 {
+char str1[20],str2[20];
+int len1,len2,i;
+printf("enter string1\n");
+scanf("%s",str1);
+printf("enter string2\n");
+scanf("%s",str2);
