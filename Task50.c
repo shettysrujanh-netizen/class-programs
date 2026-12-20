@@ -9,3 +9,7 @@ printf("enter string1\n");
 scanf("%s",str1);
 printf("enter string2\n");
 scanf("%s",str2);
+len1=strlen(str1);
+len2=strlen(str2);
+printf("string1=%d\n",len1);
+printf("string2=%d\n",len2);
