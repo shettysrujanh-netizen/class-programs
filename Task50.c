@@ -13,3 +13,8 @@ len1=strlen(str1);
 len2=strlen(str2);
 printf("string1=%d\n",len1);
 printf("string2=%d\n",len2);
+if(len1!=len2)
+printf("strings are different\n");
+exit(0);
+for(i=0;str1[i]!='\0';i++)
+{
