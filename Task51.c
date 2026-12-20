@@ -14,3 +14,30 @@ scanf("%d %d", &m, &n);
 
 printf("Enter the order of matrix B\n");
 scanf("%d %d", &p, &q);
+if (n != p)
+{
+printf("Matrix multiplication not possible\n");
+}
+else
+{
+printf("Enter the elements of matrix A\n");
+read_matrix(a, m, n);
+
+printf("Matrix A is displayed as\n");
+print_matrix(a, m, n);
+
+printf("Enter the elements of matrix B\n");
+read_matrix(b, p, q);
+
+printf("Matrix B is displayed as\n");
+print_matrix(b, p, q);
+
+printf("\nMatrix multiplication\n");
+compute_matrix(a, b, c, m, n, q);
+
+printf("Resultant matrix\n");
+print_matrix(c, m, q);
+}
+
+return 0;
+}
