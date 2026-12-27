@@ -25,3 +25,8 @@ else
 {
 strcpy(result, "Fail");
 }
+printf("\nStudent Name: %s", name);
+printf("\nResult: %s\n", result);
+
+return 0;
+}
