@@ -11,3 +11,11 @@ x=(degree*Pi)/180;
 num=x;
 den=1;
 i=2;
+do
+{
+term=num/den;
+sum=sum+term;
+num=-num*x*x;
+den=den*i*(i+1);
+i=i+2;
+}
