@@ -9,3 +9,7 @@ printf("Enter student name: ");
 scanf("%s", name);
 printf("Enter marks: ");
 scanf("%d", &marks);
+if (marks >= 75)
+{
+strcpy(result, "Distinction");
+}
