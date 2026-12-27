@@ -21,3 +21,7 @@ else if (marks >= 35)
 {
 strcpy(result, "Pass");
 }
+else 
+{
+strcpy(result, "Fail");
+}
