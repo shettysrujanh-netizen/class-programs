@@ -13,3 +13,7 @@ if (marks >= 75)
 {
 strcpy(result, "Distinction");
 }
+else if (marks >= 60) 
+{
+strcpy(result, "First Class");
+}
