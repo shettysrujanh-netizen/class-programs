@@ -5,3 +5,7 @@ int main()
 char name[50];
 char result[20];
 int marks;
+printf("Enter student name: ");
+scanf("%s", name);
+printf("Enter marks: ");
+scanf("%d", &marks);
