@@ -17,3 +17,7 @@ else if (marks >= 60)
 {
 strcpy(result, "First Class");
 }
+else if (marks >= 35) 
+{
+strcpy(result, "Pass");
+}
