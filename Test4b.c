@@ -8,3 +8,7 @@ if(storage<=200)
 {
 bill=storage*0.80;
 }
+else if(storage<=300)
+{
+bill=(200*0.80)+(storage-200)*0.90;
+}
