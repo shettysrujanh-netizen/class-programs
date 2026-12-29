@@ -17,3 +17,10 @@ else
 bill=(200*0.80)+(100*0.90)+(storage-300)*1.0;
 }
 bill=bill+100;
+if(bill>400)
+{
+bill=bill+(bill*0.15);
+}
+printf("the total amount payable is:%f",bill);
+}
+
