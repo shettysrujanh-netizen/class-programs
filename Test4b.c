@@ -4,3 +4,7 @@ void main()
 float storage,bill;
 printf("enter the storage used in gb");
 scanf("%f",&storage);
+if(storage<=200)
+{
+bill=storage*0.80;
+}
