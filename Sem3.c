@@ -21,3 +21,8 @@ for (i = 0; i < n; i++)
       found = 1;
       break;
     }
+else if (key > a[mid])
+      low = mid + 1;
+    else
+      high = mid - 1;
+  }
