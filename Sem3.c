@@ -5,3 +5,11 @@ int a[100], n, i, low, high, mid, key, found = 0;
  printf("Enter the size of array\n");
  scanf("%d", &n);
  printf("Enter %d elements in ascending order\n", n);
+for (i = 0; i < n; i++)
+  {
+    scanf("%d", &a[i]);
+  }
+ printf("Enter the element to be searched\n");
+ scanf("%d", &key);
+ low = 0;
+ high = n - 1;
