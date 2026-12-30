@@ -9,5 +9,7 @@ void main()
 {
 scanf("%d",&a[i]);
 }
+ printf("enter the element to be searched\n");
+scanf("%d",&key);
   
   
