@@ -11,5 +11,12 @@ scanf("%d",&a[i]);
 }
  printf("enter the element to be searched\n");
 scanf("%d",&key);
+  for(i=0;i<n;i++)
+{
+if(key==a[i])
+{
+flag=1; break;
+}
+}
   
   
