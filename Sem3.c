@@ -26,3 +26,8 @@ else if (key > a[mid])
     else
       high = mid - 1;
   }
+if (found == 1)
+   printf("Element found at position %d\n", mid + 1);
+  else
+   printf("Element not found\n");
+}
