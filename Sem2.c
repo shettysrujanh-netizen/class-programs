@@ -21,4 +21,5 @@ temp=a[j];
 }
 }
 }
+ printf("sorted elements");
   
