@@ -2,7 +2,8 @@
 void main()
 {
   int a[50],n,i,j,temp;
-  printf("enter the elements");
+  printf("enter the number elements");
   scanf("%d",&n);
+  printf("enter the elements");
   
   
