@@ -20,5 +20,7 @@ flag=1; break;
 }
  if (flag==1)
    printf("element found at position %d\n",i+1);
-  
+  else
+   printf("elements not found\n");
+}
   
