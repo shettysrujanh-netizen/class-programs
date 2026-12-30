@@ -2,4 +2,7 @@
 void main()
 {
   int a[50],n,i,j,temp;
+  printf("enter the elements");
+  scanf("%d",&n);
+  
   
