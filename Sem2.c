@@ -2,7 +2,7 @@
 void main()
 {
   int a[50],n,i,j,temp;
-  printf("enter the number elements");
+  printf("enter the number of elements");
   scanf("%d",&n);
   printf("enter the elements");
   for(i=0;i<n;i++)
@@ -22,4 +22,9 @@ temp=a[j];
 }
 }
  printf("sorted elements");
-  
+for(i=0;i<n;i++)
+{
+printf("%d\t",a[i]);
+}
+}
+
