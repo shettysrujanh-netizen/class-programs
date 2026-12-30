@@ -13,3 +13,11 @@ for (i = 0; i < n; i++)
  scanf("%d", &key);
  low = 0;
  high = n - 1;
+  while (low <= high)
+  {
+    mid = (low + high) / 2;
+    if (key == a[mid])
+    {
+      found = 1;
+      break;
+    }
