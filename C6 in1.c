@@ -141,3 +141,11 @@ if (n < 0 || n > 20)
         printf("%d is EVEN\n", n);
     else
         printf("%d is ODD\n", n);
+for (i = 1; i <= n; i++)
+        fact = fact * i;
+    printf("Factorial of %d = %lld\n", n, fact);
+
+    printf("Multiplication table of %d:\n", n);
+    for (i = 1; i <= 10; i++)
+        printf("%d x %d = %d\n", n, i, n * i);
+}
