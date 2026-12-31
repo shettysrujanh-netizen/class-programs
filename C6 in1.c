@@ -131,3 +131,13 @@ void numberTools(void)
 
     printf("Enter a number (0 to 20): ");
     scanf("%d", &n);
+if (n < 0 || n > 20)
+    {
+        printf("Number out of range.\n");
+        return;
+    }
+
+    if (n % 2 == 0)
+        printf("%d is EVEN\n", n);
+    else
+        printf("%d is ODD\n", n);
