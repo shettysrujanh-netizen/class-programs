@@ -124,3 +124,10 @@ void temperature(void)
     c = (f - 32) * 5 / 9;
     printf("%.2f F = %.2f C\n", f, c);
 }
+void numberTools(void)
+{
+    int n, i;
+    long long fact = 1;
+
+    printf("Enter a number (0 to 20): ");
+    scanf("%d", &n);
