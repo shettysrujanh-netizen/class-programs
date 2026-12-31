@@ -51,3 +51,18 @@ void calculator(void)
     scanf(" %c", &op);
     printf("Enter second number: ");
     scanf("%f", &b);
+
+    switch (op)
+    {
+        case '+': printf("Result = %.2f\n", a + b); break;
+        case '-': printf("Result = %.2f\n", a - b); break;
+        case '*': printf("Result = %.2f\n", a * b); break;
+        case '/':
+            if (b == 0)
+                printf("Error: cannot divide by zero.\n");
+            else
+                printf("Result = %.2f\n", a / b);
+            break;
+        default: printf("Unknown operator.\n");
+    }
+}
