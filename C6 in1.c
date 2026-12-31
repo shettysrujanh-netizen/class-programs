@@ -110,3 +110,17 @@ else if (shape == 4)
         printf("Invalid shape.\n");
     }
 }
+void temperature(void)
+{
+    float c, f;
+
+    printf("Enter temperature in Celsius: ");
+    scanf("%f", &c);
+    f = (c * 9 / 5) + 32;
+    printf("%.2f C = %.2f F\n", c, f);
+
+    printf("Enter temperature in Fahrenheit: ");
+    scanf("%f", &f);
+    c = (f - 32) * 5 / 9;
+    printf("%.2f F = %.2f C\n", f, c);
+}
