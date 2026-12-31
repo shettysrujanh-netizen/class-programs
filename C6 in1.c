@@ -66,3 +66,19 @@ void calculator(void)
         default: printf("Unknown operator.\n");
     }
 }
+void shapes(void)
+{
+    int shape;
+    float r, l, w, base, height;
+
+    printf("1. Circle  2. Rectangle  3. Triangle  4. Distance between points\n");
+    printf("Choose shape: ");
+    scanf("%d", &shape);
+
+    if (shape == 1)
+    {
+        printf("Enter radius: ");
+        scanf("%f", &r);
+        printf("Area = %.2f\n", 3.14159 * r * r);
+        printf("Circumference = %.2f\n", 2 * 3.14159 * r);
+    }
