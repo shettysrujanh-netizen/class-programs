@@ -89,3 +89,9 @@ else if (shape == 2)
         printf("Area = %.2f\n", l * w);
         printf("Perimeter = %.2f\n", 2 * (l + w));
     }
+else if (shape == 3)
+    {
+        printf("Enter base and height: ");
+        scanf("%f %f", &base, &height);
+        printf("Area = %.2f\n", 0.5 * base * height);
+    }
