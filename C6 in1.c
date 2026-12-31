@@ -149,3 +149,18 @@ for (i = 1; i <= n; i++)
     for (i = 1; i <= 10; i++)
         printf("%d x %d = %d\n", n, i, n * i);
 }
+
+void studentResult(void)
+{
+    int marks[5];
+    int i, total = 0;
+    float percentage;
+    char grade;
+
+    printf("Enter marks of 5 subjects (out of 100):\n");
+    for (i = 0; i < 5; i++)
+    {
+        printf("Subject %d: ", i + 1);
+        scanf("%d", &marks[i]);
+        total = total + marks[i];
+    }
