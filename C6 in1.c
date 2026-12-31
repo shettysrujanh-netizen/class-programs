@@ -10,4 +10,18 @@ void patterns(void);
 
 int main()
 {
+int choice;
+
+    do
+    {
+        printf("\n========== MINI TOOLBOX ==========\n");
+        printf("1. Calculator\n");
+        printf("2. Area of shapes\n");
+        printf("3. Temperature converter\n");
+        printf("4. Number tools (even/odd, factorial)\n");
+        printf("5. Student result\n");
+        printf("6. Patterns\n");
+        printf("0. Exit\n");
+        printf("Enter your choice: ");
+        scanf("%d", &choice);
 
