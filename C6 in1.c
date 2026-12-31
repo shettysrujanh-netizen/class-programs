@@ -212,3 +212,4 @@ printf("\nPyramid:\n");
             printf("%d", j);
         printf("\n");
     }
+}
