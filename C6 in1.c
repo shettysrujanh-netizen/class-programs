@@ -36,3 +36,7 @@ switch (choice)
             default: printf("Invalid choice, try again.\n");
         }
     }
+        while (choice != 0);
+
+    return 0;
+}
