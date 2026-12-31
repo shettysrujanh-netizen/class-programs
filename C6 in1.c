@@ -171,3 +171,13 @@ percentage = total / 5.0;
     else if (percentage >= 60) grade = 'C';
     else if (percentage >= 40) grade = 'D';
     else                       grade = 'F';
+printf("\n----- RESULT -----\n");
+    printf("Total      : %d / 500\n", total);
+    printf("Percentage : %.2f%%\n", percentage);
+    printf("Grade      : %c\n", grade);
+
+    if (grade == 'F')
+        printf("Status     : FAIL\n");
+    else
+        printf("Status     : PASS\n");
+}
