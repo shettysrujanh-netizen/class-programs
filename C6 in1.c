@@ -24,4 +24,15 @@ int choice;
         printf("0. Exit\n");
         printf("Enter your choice: ");
         scanf("%d", &choice);
-
+switch (choice)
+        {
+            case 1: calculator();    break;
+            case 2: shapes();        break;
+            case 3: temperature();   break;
+            case 4: numberTools();   break;
+            case 5: studentResult(); break;
+            case 6: patterns();      break;
+            case 0: printf("Thank you, bye!\n"); break;
+            default: printf("Invalid choice, try again.\n");
+        }
+    }
