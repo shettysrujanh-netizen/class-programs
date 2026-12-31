@@ -181,3 +181,17 @@ printf("\n----- RESULT -----\n");
     else
         printf("Status     : PASS\n");
 }
+void patterns(void)
+{
+    int rows, i, j;
+
+    printf("Enter number of rows: ");
+    scanf("%d", &rows);
+
+    printf("\nStar staircase:\n");
+    for (i = 1; i <= rows; i++)
+    {
+        for (j = 1; j <= i; j++)
+            printf("*");
+        printf("\n");
+    }
