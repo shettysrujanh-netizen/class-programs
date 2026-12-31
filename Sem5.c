@@ -19,8 +19,8 @@ long int factorial(int n);
 }
 long int factorial(int n) {
     if (n == 0 || n == 1) {
-        return 1; // Base case: stops recursion
+        return 1; 
     } else {
-        return n * factorial(n - 1); // Recursive call
+        return n * factorial(n - 1); 
     }
 }
