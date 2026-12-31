@@ -82,3 +82,10 @@ void shapes(void)
         printf("Area = %.2f\n", 3.14159 * r * r);
         printf("Circumference = %.2f\n", 2 * 3.14159 * r);
     }
+else if (shape == 2)
+    {
+        printf("Enter length and width: ");
+        scanf("%f %f", &l, &w);
+        printf("Area = %.2f\n", l * w);
+        printf("Perimeter = %.2f\n", 2 * (l + w));
+    }
