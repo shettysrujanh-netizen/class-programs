@@ -13,3 +13,4 @@ for(i=len-1;i>=0;i--)
 str2[j]=str1[i];
 j++;
 }
+str2[j]='\0';
