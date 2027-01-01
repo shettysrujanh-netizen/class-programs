@@ -16,3 +16,6 @@ j++;
 str2[j]='\0';
 printf("the original string=%s\n",str1);
 printf("the reversed string=%s\n",str2);
+x=strcmp(str1,str2);
+if(x==0)
+printf("%s is palindrome\n",str1);
