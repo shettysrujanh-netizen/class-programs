@@ -4,3 +4,5 @@ int main()
 {
 char str1[50],str2[50];
 int i,j,len,x;
+printf("enter string 1\n");
+scanf("%s",str1);
